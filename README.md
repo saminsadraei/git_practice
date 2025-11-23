@@ -1,8 +1,12 @@
-# Title
+# Django Project
 
 
-## Subtitle
+## How to run
 This is a paragragh.
 
 this is another paragraph.
+
+## How to test
+..
+..
 
